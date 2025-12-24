@@ -1,0 +1,75 @@
+﻿<Window x:Class="WPFApp.View.EditPredmet"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{ns:Loc EditSubject}"
+        Height="400" Width="500"
+        ResizeMode="NoResize"
+        xmlns:ns="clr-namespace:WPFApp.Localization"
+        WindowStartupLocation="CenterScreen"
+        SizeToContent="Height"
+        >
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="130"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Šifra -->
+            <RowDefinition Height="Auto"/>
+            <!-- Naziv -->
+            <RowDefinition Height="Auto"/>
+            <!-- Godina -->
+            <RowDefinition Height="Auto"/>
+            <!-- Semestar -->
+            <RowDefinition Height="Auto"/>
+            <!-- ESPB -->
+            <RowDefinition Height="Auto"/>
+            <!-- Profesor -->
+            <RowDefinition Height="40"/>
+            <!-- Dugmad -->
+        </Grid.RowDefinitions>
+
+        <!-- Labeli -->
+        <Label Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc Code}" />
+        <Label Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc Name}" />
+        <Label Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc YearOfStudy}" />
+        <Label Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc Semester}" />
+        <Label Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc ECTS}" />
+        <Label Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" Margin="0,5" Content="{ns:Loc Professors}" />
+
+
+        <!-- Inputi -->
+        <TextBox Grid.Row="0" Grid.Column="1" Margin="0,5"
+                 Text="{Binding Path=PredmetDto.sifraPredmeta, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" />
+
+        <TextBox Grid.Row="1" Grid.Column="1" Margin="0,5"
+                 Text="{Binding Path=PredmetDto.nazivPredmeta, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" />
+
+        <ComboBox Grid.Row="2" Grid.Column="1" Margin="0,5"
+                  ItemsSource="{Binding GodineStudija}"
+                  SelectedItem="{Binding PredmetDto.godinaStudija, Mode=TwoWay}" />
+
+        <ComboBox Grid.Row="3" Grid.Column="1" Margin="0,5"
+                  ItemsSource="{Binding Semestri}"
+                  SelectedItem="{Binding PredmetDto.stringSemestar, Mode=TwoWay}" />
+
+        <TextBox Grid.Row="4" Grid.Column="1" Margin="0,5"
+                 Text="{Binding Path=PredmetDto.ESPB, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" />
+
+        <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal" Margin="0,5" >
+            <TextBox Width="200" IsReadOnly="True"
+                     Text="{Binding Path=PredmetDto.ProfesorImePrez, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" />
+            <Button x:Name="AddProfBtn" Width="25" Height="25" Margin="5,0,0,0" Content="+" IsEnabled="True" Click="AddProfessor_Click" />
+            <Button x:Name="RemoveProfBtn" Width="25" Height="25" Margin="5,0,0,0" Content="-" IsEnabled="True" Click="RemoveProfessor_Click" />
+        </StackPanel>
+
+        <!-- Dugmad -->
+        <StackPanel Grid.Row="6" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0" >
+            <Button Width="100" Height="30" Margin="0,0,10,0" Content="{ns:Loc Confirm}" Click="Edit_Click" />
+            <Button Width="100" Height="30" Content="{ns:Loc Cancel}" Click="Cancel_Click" />
+        </StackPanel>
+
+    </Grid>
+</Window>
+

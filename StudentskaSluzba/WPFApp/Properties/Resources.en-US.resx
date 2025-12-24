@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Passed</value>
+  </data>
+  <data name="TotalECTS" xml:space="preserve">
+    <value>Total ECTS: </value>
+  </data>
+  <data name="AcademicTitle" xml:space="preserve">
+    <value>Academic title</value>
+  </data>
+  <data name="AddCourseToStudent" xml:space="preserve">
+    <value>Add Course To Student</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AddEntity" xml:space="preserve">
+    <value>Add entity</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="AddSubject" xml:space="preserve">
+    <value>Add subject</value>
+  </data>
+  <data name="Author1" xml:space="preserve">
+    <value>Author 1: Vukašin Andrijašević – Application developer and designer.</value>
+  </data>
+  <data name="Author2" xml:space="preserve">
+    <value>Author 2: Petar Bratić – Database specialist.</value>
+  </data>
+  <data name="Authors" xml:space="preserve">
+    <value>Authors</value>
+  </data>
+  <data name="AverageGrade" xml:space="preserve">
+    <value>Average grade: </value>
+  </data>
+  <data name="ProsecnaOcena" xml:space="preserve">
+    <value>Average grade</value>
+  </data>
+  <data name="BadFormatTryAgain" xml:space="preserve">
+    <value>Inappropriate format. Please try again.</value>
+  </data>
+  <data name="BirthDate" xml:space="preserve">
+    <value>Birth date</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="RevokeGrade" xml:space="preserve">
+    <value>RevokeGrade</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="CourseCode" xml:space="preserve">
+    <value>Course code</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="DeleteEntity" xml:space="preserve">
+    <value>Delete entity</value>
+  </data>
+  <data name="Departments" xml:space="preserve">
+    <value>Departments</value>
+  </data>
+  <data name="Description1" xml:space="preserve">
+    <value>This application allows management and monitoring of data about students, professors, and subjects.</value>
+  </data>
+  <data name="ECTS" xml:space="preserve">
+    <value>ECTS</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="EditEntity" xml:space="preserve">
+    <value>Edit entity</value>
+  </data>
+  <data name="EditProfessor" xml:space="preserve">
+    <value>Edit professor</value>
+  </data>
+  <data name="EditStudent" xml:space="preserve">
+    <value>Edit student</value>
+  </data>
+  <data name="EditSubject" xml:space="preserve">
+    <value>Edit subject</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="EnterAcademicTitle" xml:space="preserve">
+    <value>Enter academic title.</value>
+  </data>
+  <data name="EnterAddress" xml:space="preserve">
+    <value>Enter address.</value>
+  </data>
+  <data name="EnterBirthDate" xml:space="preserve">
+    <value>Enter birth date.</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Enter first name.</value>
+  </data>
+  <data name="EnterGrade" xml:space="preserve">
+    <value>Enter grade</value>
+  </data>
+  <data name="EnterIdCardNumber" xml:space="preserve">
+    <value>Enter id card number.</value>
+  </data>
+  <data name="EnterIndex" xml:space="preserve">
+    <value>Enter index number.</value>
+  </data>
+  <data name="ExamTaking" xml:space="preserve">
+    <value>Exam Taking</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Enter last name.</value>
+  </data>
+  <data name="EnterMail" xml:space="preserve">
+    <value>Enter mail address.</value>
+  </data>
+  <data name="EnterPhoneNumber" xml:space="preserve">
+    <value>Enter phone number.</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>First name</value>
+  </data>
+  <data name="FundingStatus" xml:space="preserve">
+    <value>Funding status</value>
+  </data>
+  <data name="Grade" xml:space="preserve">
+    <value>Grade</value>
+  </data>
+  <data name="Header" xml:space="preserve">
+    <value>About the application "Studentska služba" by Vule and Pera</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="HoD" xml:space="preserve">
+    <value>Head of department</value>
+  </data>
+  <data name="IdCard" xml:space="preserve">
+    <value>Id card</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Last name</value>
+  </data>
+  <data name="Localization" xml:space="preserve">
+    <value>Localization</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>Course Name</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="NewProfessor" xml:space="preserve">
+    <value>New professor</value>
+  </data>
+  <data name="NewStudent" xml:space="preserve">
+    <value>New student</value>
+  </data>
+  <data name="NewSubject" xml:space="preserve">
+    <value>New subject</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="PhoneNum" xml:space="preserve">
+    <value>Phone num</value>
+  </data>
+  <data name="Professors" xml:space="preserve">
+    <value>Professors</value>
+  </data>
+  <data name="ProfessorsCourses" xml:space="preserve">
+    <value>Professor's courses</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SelectProfessor" xml:space="preserve">
+    <value>Select a professor</value>
+  </data>
+  <data name="SelfFinanced" xml:space="preserve">
+    <value>Self-financed</value>
+  </data>
+  <data name="Semester" xml:space="preserve">
+    <value>Semester</value>
+  </data>
+  <data name="Serbian" xml:space="preserve">
+    <value>Serbian</value>
+  </data>
+  <data name="SetAsHead" xml:space="preserve">
+    <value>Set as head</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="SingleCatedraView" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="StateFunded" xml:space="preserve">
+    <value>State-funded</value>
+  </data>
+  <data name="StService" xml:space="preserve">
+    <value>Student Service</value>
+  </data>
+  <data name="Students" xml:space="preserve">
+    <value>Students</value>
+  </data>
+  <data name="StudentSubjectRequirement" xml:space="preserve">
+    <value>StudentSubjectRequirement</value>
+  </data>
+  <data name="RemoveSubject" xml:space="preserve">
+    <value>Remove Subject</value>
+  </data>
+  <data name="Subjects" xml:space="preserve">
+    <value>Subjects</value>
+  </data>
+  <data name="SubjectsTabButton1" xml:space="preserve">
+    <value>Show all students enrolled in both selected subjects.</value>
+  </data>
+  <data name="SubjectsTabButton2" xml:space="preserve">
+    <value>Show all students enrolled in one, but not in the other selected subject.</value>
+  </data>
+  <data name="SubjectsTabMessage" xml:space="preserve">
+    <value>You must select exactly two subjects.</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version 1.5.4</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="WorkExperience" xml:space="preserve">
+    <value>Work experience in years</value>
+  </data>
+  <data name="YearOfStudy" xml:space="preserve">
+    <value>Year of study</value>
+  </data>
+  <data name="SingleKatedraView" xml:space="preserve">
+    <value>Single Department</value>
+  </data>
+  <data name="CurrentYear" xml:space="preserve">
+    <value>Current Year of Study</value>
+  </data>
+  <data name="NoProfessorHasBeenChosen" xml:space="preserve">
+    <value>No professor has been chosen!</value>
+  </data>
+  <data name="NoStudentHasBeenChosen" xml:space="preserve">
+    <value>No student has been chosen!</value>
+  </data>
+  <data name="NoSubjectHasBeenChosen" xml:space="preserve">
+    <value>No subject has been chosen!</value>
+  </data>
+  <data name="AreYouSureProf" xml:space="preserve">
+    <value>Are you sure you want to delete professor</value>
+  </data>
+  <data name="AreYouSureStud" xml:space="preserve">
+    <value>Are you sure you want to delete student</value>
+  </data>
+  <data name="AreYouSureSubj" xml:space="preserve">
+    <value>Are you sure you want to delete subject</value>
+  </data>
+  <data name="CancelGrade" xml:space="preserve">
+    <value>Are you sure you want to cancel the grade?</value>
+  </data>
+  <data name="ProfConditionDepartment" xml:space="preserve">
+    <value>The selected professor does not meet the requirements to be the head of the department!</value>
+  </data>
+  <data name="ProfWarningDepartment" xml:space="preserve">
+    <value>The selected professor is already the head of this department!</value>
+  </data>
+</root>

@@ -1,0 +1,33 @@
+﻿<Window x:Class="WPFApp.View.Katedre_View"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:ns="clr-namespace:WPFApp.Localization"
+        xmlns:local="clr-namespace:WPFApp.View"
+        mc:Ignorable="d"
+        Title="{ns:Loc Departments}" Height="450" Width="550">
+    <Grid>
+        <TabControl Margin="30" x:Name="MyTabControl">
+            <TabItem Header="{ns:Loc Departments}">
+                <Grid>
+                    <!-- DataGrid za prikaz katedri -->
+                    <DataGrid AutoGenerateColumns="False" HeadersVisibility="Column" Margin="15 15 15 60"
+                             ItemsSource="{Binding Katedre}" CanUserAddRows="False" x:Name="KatedreDataGrid"
+                             SelectionChanged="KatedreDataGrid_SelectionChanged">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="{ns:Loc Code}" Binding="{Binding sifra, Mode=OneWay}" Width="*"/>
+                            <DataGridTextColumn Header="{ns:Loc Name}" Binding="{Binding naziv, Mode=OneWay}" Width="5*"/>
+                            
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <!-- Dugme ispod DataGrid-a -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="10 0 15 15">
+                        <Button Content="{ns:Loc Show}" Width="100" Click="IzaberiKatedru_Click" />
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

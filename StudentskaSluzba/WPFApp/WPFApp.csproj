@@ -1,0 +1,68 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="ikonice\add.png" />
+    <None Remove="ikonice\close-button.png" />
+    <None Remove="ikonice\delete.png" />
+    <None Remove="ikonice\diskette.png" />
+    <None Remove="ikonice\edit.png" />
+    <None Remove="ikonice\info-button.png" />
+    <None Remove="ikonice\open-folder.png" />
+    <None Remove="ikonice\pera.jpg" />
+    <None Remove="ikonice\search.png" />
+    <None Remove="ikonice\vukasin.jpg" />
+    <None Remove="ikonice\vule.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ikonice\close-button.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ikonice\diskette.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ikonice\info-button.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ikonice\open-folder.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentskaSluzba\StudentskaSluzba.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="ikonice\add.png" />
+    <Resource Include="ikonice\delete.png" />
+    <Resource Include="ikonice\edit.png" />
+    <Resource Include="ikonice\pera.jpg" />
+    <Resource Include="ikonice\search.png" />
+    <Resource Include="ikonice\vule.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

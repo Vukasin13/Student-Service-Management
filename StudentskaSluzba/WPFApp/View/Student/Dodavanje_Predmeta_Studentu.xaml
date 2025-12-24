@@ -1,0 +1,38 @@
+﻿<Window x:Class="WPFApp.View.Dodavanje_Predmeta_Studentu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFApp.View"
+        xmlns:ns="clr-namespace:WPFApp.Localization"
+        mc:Ignorable="d"
+        Title="{ns:Loc AddCourseToStudent}" Height="450" Width="800">
+    <Grid>
+        <Grid Margin="20">
+            <!-- Tekst za naslov -->
+            <TextBlock Text="{ns:Loc Subjects}" 
+               FontSize="16" 
+               FontWeight="Bold" 
+               Margin="0,0,0,10" 
+               HorizontalAlignment="Left"/>
+
+            <!-- ListBox za prikaz predmeta -->
+            <ListBox ItemsSource="{Binding Predmeti}" 
+             Margin="0,30,0,35"
+             HorizontalAlignment="Stretch" 
+             VerticalAlignment="Stretch"
+             SelectionChanged="ListBox_SelectionChanged"
+             x:Name="listBox"/>
+
+            <!-- Dugmadi na dnu -->
+            <StackPanel Orientation="Horizontal" 
+                HorizontalAlignment="Right" 
+                VerticalAlignment="Bottom" 
+                Margin="0,20,0,0">
+                <Button Content="{ns:Loc Confirm}" Width="100" Margin="5" Click="Potvrdi_Click"
+                x:Name="Potvrdi" IsEnabled="False"/>
+                <Button Content="{ns:Loc Cancel}" Width="100" Margin="5" Click="Odustani_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

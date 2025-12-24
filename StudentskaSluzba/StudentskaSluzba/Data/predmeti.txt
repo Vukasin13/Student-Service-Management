@@ -1,0 +1,20 @@
+E79|Napredni algoritmi i strukture podataka|ZIMSKI|4|1|6|4|1,2,3|1
+E76|Testiranje softvera|LETNJI|1|1|9|4|1,2,3|2
+E94|Specifikacija i modeliranje softvera|LETNJI|3|4|4||1,2,4,5|3
+E12|Uvod u informacione tehnologije u geomatici|LETNJI|3|1|8|2|1|4
+E23|Tehnologije i sistemi eUprave|ZIMSKI|1|2|4|1,2||5
+E60|Klijentske web tehnologije|ZIMSKI|3|6|5|1||6
+E75|Internet mreže|LETNJI|1|7|7|||7
+E67|XML i veb servisi|LETNJI|2|2|10|||8
+E51|Metodologije razvoja softvera|ZIMSKI|3|10|4|||9
+E74|Uvod u informacione tehnologije u geomatici|ZIMSKI|3|0|8|||10
+E17|Poslovna informatika|LETNJI|3|5|10|||11
+E8|Mašinsko učenje|ZIMSKI|3|9|10|||12
+E19|Soft kompjuting|LETNJI|1|3|10|||13
+E24|Specifikacija i modeliranje softvera|ZIMSKI|2|10|6|||14
+E38|Informaciona bezbednost|ZIMSKI|3|5|7|||15
+E9|Serverske web tehnologije|ZIMSKI|4|4|4|||16
+E37|Objektno orijentisano programiranje 1|ZIMSKI|2|9|7|||17
+E5|Servisno orijentisane arhitekture|LETNJI|2|7|7|||18
+E62|Sistemi bazirani na znanju|LETNJI|3|7|4|||19
+E43|Tehnologije i alati u mašinskom učenju|LETNJI|4|9|8|||20

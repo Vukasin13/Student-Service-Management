@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>O aplikaciji</value>
+  </data>
+  <data name="Passed" xml:space="preserve">
+    <value>Polozen</value>
+  </data>
+  <data name="TotalECTS" xml:space="preserve">
+    <value>Ukupno ESPB: </value>
+  </data>
+  <data name="AcademicTitle" xml:space="preserve">
+    <value>Zvanje</value>
+  </data>
+  <data name="AddCourseToStudent" xml:space="preserve">
+    <value>Dodavanje predmeta studentu</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="AddEntity" xml:space="preserve">
+    <value>Dodaj entitet</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Adresa stanovanja</value>
+  </data>
+  <data name="AddSubject" xml:space="preserve">
+    <value>Dodaj predmet</value>
+  </data>
+  <data name="Author1" xml:space="preserve">
+    <value>Autor 1: Vukašin Andrijašević - Programer i dizajner aplikacija.</value>
+  </data>
+  <data name="Author2" xml:space="preserve">
+    <value>Autor 2: Petar Bratić - Specijalista za baze podataka.</value>
+  </data>
+  <data name="Authors" xml:space="preserve">
+    <value>Autori</value>
+  </data>
+  <data name="AverageGrade" xml:space="preserve">
+    <value>Prosek: </value>
+  </data>
+  <data name="ProsecnaOcena" xml:space="preserve">
+    <value>Prosek</value>
+  </data>
+  <data name="BadFormatTryAgain" xml:space="preserve">
+    <value>Neodgovarajući format. Pokušajte ponovo.</value>
+  </data>
+  <data name="BirthDate" xml:space="preserve">
+    <value>Datum rođenja</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="RevokeGrade" xml:space="preserve">
+    <value>Ponisti Ocenu</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Šifra</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Potvrdi</value>
+  </data>
+  <data name="CourseCode" xml:space="preserve">
+    <value>Šifra predmeta</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Datum</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Obriši</value>
+  </data>
+  <data name="DeleteEntity" xml:space="preserve">
+    <value>Obriši entitet</value>
+  </data>
+  <data name="Departments" xml:space="preserve">
+    <value>Katedre</value>
+  </data>
+  <data name="Description1" xml:space="preserve">
+    <value>Ova aplikacija omogućava upravljanje i praćenje podataka o studentima, profesorima i predmetima.</value>
+  </data>
+  <data name="ECTS" xml:space="preserve">
+    <value>ESPB</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Uredi</value>
+  </data>
+  <data name="EditEntity" xml:space="preserve">
+    <value>Izmeni entitet</value>
+  </data>
+  <data name="EditProfessor" xml:space="preserve">
+    <value>Uredi profesora</value>
+  </data>
+  <data name="EditStudent" xml:space="preserve">
+    <value>Uredi studenta</value>
+  </data>
+  <data name="EditSubject" xml:space="preserve">
+    <value>Uredi predmet</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email adresa</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>Engleski</value>
+  </data>
+  <data name="EnterAcademicTitle" xml:space="preserve">
+    <value>Unesite zvanje.</value>
+  </data>
+  <data name="EnterAddress" xml:space="preserve">
+    <value>Unesite adresu stanovanja.</value>
+  </data>
+  <data name="EnterBirthDate" xml:space="preserve">
+    <value>Unesite datum rođenja.</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Unesite ime.</value>
+  </data>
+  <data name="EnterGrade" xml:space="preserve">
+    <value>Unos ocene</value>
+  </data>
+  <data name="EnterIdCardNumber" xml:space="preserve">
+    <value>Unesite broj lične karte.</value>
+  </data>
+  <data name="EnterIndex" xml:space="preserve">
+    <value>Unesite broj indeksa.</value>
+  </data>
+  <data name="ExamTaking" xml:space="preserve">
+    <value>Polaganje</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Unesite prezime.</value>
+  </data>
+  <data name="EnterMail" xml:space="preserve">
+    <value>Unesite mail adresu.</value>
+  </data>
+  <data name="EnterPhoneNumber" xml:space="preserve">
+    <value>Unesite broj telefona.</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fajl</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Nepolozeni</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Ime</value>
+  </data>
+  <data name="FundingStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Grade" xml:space="preserve">
+    <value>Ocena</value>
+  </data>
+  <data name="Header" xml:space="preserve">
+    <value>O aplikaciji Studentska služba by Vule i Pera</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Pomoć</value>
+  </data>
+  <data name="HoD" xml:space="preserve">
+    <value>Šef katedre</value>
+  </data>
+  <data name="IdCard" xml:space="preserve">
+    <value>Broj lične karte</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Prezime</value>
+  </data>
+  <data name="Localization" xml:space="preserve">
+    <value>Lokalizacija</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Naziv</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>Naziv Predmeta</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Novi</value>
+  </data>
+  <data name="NewProfessor" xml:space="preserve">
+    <value>Novi profesor</value>
+  </data>
+  <data name="NewStudent" xml:space="preserve">
+    <value>Novi student</value>
+  </data>
+  <data name="NewSubject" xml:space="preserve">
+    <value>Novi predmet</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Otvori</value>
+  </data>
+  <data name="PhoneNum" xml:space="preserve">
+    <value>Broj telefona</value>
+  </data>
+  <data name="Professors" xml:space="preserve">
+    <value>Profesori</value>
+  </data>
+  <data name="ProfessorsCourses" xml:space="preserve">
+    <value>Predmeti koje drži profesor</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Sačuvaj</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Pretraži</value>
+  </data>
+  <data name="SelectProfessor" xml:space="preserve">
+    <value>Odaberi profesora</value>
+  </data>
+  <data name="SelfFinanced" xml:space="preserve">
+    <value>Samofinansiranje</value>
+  </data>
+  <data name="Semester" xml:space="preserve">
+    <value>Semestar</value>
+  </data>
+  <data name="Serbian" xml:space="preserve">
+    <value>Srpski</value>
+  </data>
+  <data name="SetAsHead" xml:space="preserve">
+    <value>Postavi za šefa</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Prikaži</value>
+  </data>
+  <data name="SingleCatedraView" xml:space="preserve">
+    <value>Prikaz katedre</value>
+  </data>
+  <data name="StateFunded" xml:space="preserve">
+    <value>Budžet</value>
+  </data>
+  <data name="StService" xml:space="preserve">
+    <value>Studentska služba</value>
+  </data>
+  <data name="Students" xml:space="preserve">
+    <value>Studenti</value>
+  </data>
+  <data name="StudentSubjectRequirement" xml:space="preserve">
+    <value>StudentUslovPredmet</value>
+  </data>
+  <data name="RemoveSubject" xml:space="preserve">
+    <value>Ukloni predmet</value>
+  </data>
+  <data name="Subjects" xml:space="preserve">
+    <value>Predmeti</value>
+  </data>
+  <data name="SubjectsTabButton1" xml:space="preserve">
+    <value>Prikaži sve studente koji slušaju oba selektovana predmeta.</value>
+  </data>
+  <data name="SubjectsTabButton2" xml:space="preserve">
+    <value>Prikaži sve studente koji slušaju jedan, ali ne i drugi selektovani predmet.</value>
+  </data>
+  <data name="SubjectsTabMessage" xml:space="preserve">
+    <value>Morate selektovati tačno dva predmeta.</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verzija 1.5.4</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Upozorenje</value>
+  </data>
+  <data name="WorkExperience" xml:space="preserve">
+    <value>Godine staža</value>
+  </data>
+  <data name="YearOfStudy" xml:space="preserve">
+    <value>Godina studija</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="SingleKatedraView" type="System.Resources.ResXNullRef, System.Windows.Forms">
+    <value />
+  </data>
+  <data name="CurrentYear" xml:space="preserve">
+    <value>Trenutna godina studija</value>
+  </data>
+  <data name="NoProfessorHasBeenChosen" xml:space="preserve">
+    <value>Nije odabran ni jedan profesor!</value>
+  </data>
+  <data name="NoStudentHasBeenChosen" xml:space="preserve">
+    <value>Nije odabran ni jedan student!</value>
+  </data>
+  <data name="NoSubjectHasBeenChosen" xml:space="preserve">
+    <value>Nije odabran ni jedan predmet!</value>
+  </data>
+  <data name="AreYouSureProf" xml:space="preserve">
+    <value>Da li ste sigurni da želite da obrišete profesora</value>
+  </data>
+  <data name="AreYouSureStud" xml:space="preserve">
+    <value>Da li ste sigurni da želite da obrišete studenta</value>
+  </data>
+  <data name="AreYouSureSubj" xml:space="preserve">
+    <value>Da li ste sigurni da želite da obrišete predmet</value>
+  </data>
+  <data name="CancelGrade" xml:space="preserve">
+    <value>Da li zaista želite da poništite ocenu?</value>
+  </data>
+  <data name="ProfConditionDepartment" xml:space="preserve">
+    <value>Izabrani profesor ne ispunjava uslove za šefa katedre!</value>
+  </data>
+  <data name="ProfWarningDepartment" xml:space="preserve">
+    <value>Izabrani profesor je već šef ove katedre!</value>
+  </data>
+</root>

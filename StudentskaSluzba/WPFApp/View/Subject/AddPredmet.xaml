@@ -1,0 +1,43 @@
+﻿<Window x:Class="WPFApp.View.AddPredmet"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:ns="clr-namespace:WPFApp.Localization"
+        xmlns:local="clr-namespace:WPFApp.View"
+        mc:Ignorable="d"
+        Title="{ns:Loc AddSubject}" Height="650" Width="800"
+        Closing="Window_Closing">
+    <Grid Margin="30">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label Grid.Row="0" Grid.Column="0" Content="{ns:Loc CourseCode}" />
+        <Label Grid.Row="1" Grid.Column="0" Content="{ns:Loc CourseName}" />
+        <Label Grid.Row="2" Grid.Column="0" Content="{ns:Loc ECTS}" />
+        <Label Grid.Row="3" Grid.Column="0" Content="{ns:Loc YearOfStudy}" />
+        <Label Grid.Row="4" Grid.Column="0" Content="{ns:Loc Semester}" />
+        <Button Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center" Click="Add_Click" Content="{ns:Loc Confirm}"></Button>
+        <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding Path=PredmetDto.sifraPredmeta, UpdateSourceTrigger=PropertyChanged, Mode=OneWayToSource}"></TextBox>
+        <TextBox Grid.Row="1" Grid.Column="1"  Text="{Binding Path=PredmetDto.nazivPredmeta, UpdateSourceTrigger=PropertyChanged, Mode=OneWayToSource}"></TextBox>
+        <TextBox Grid.Row="2" Grid.Column="1"  Text="{Binding Path=PredmetDto.ESPB, UpdateSourceTrigger=PropertyChanged, Mode=OneWayToSource}"></TextBox>
+        <ComboBox Grid.Row="3" Grid.Column="1" 
+          ItemsSource="{Binding GodineStudija}" 
+          SelectedItem="{Binding PredmetDto.godinaStudija, Mode=TwoWay}">
+        </ComboBox>
+        <ComboBox Grid.Row="4" Grid.Column="1" 
+          ItemsSource="{Binding Semestri}" 
+          SelectedItem="{Binding PredmetDto.semestar, Mode=TwoWay}">
+        </ComboBox>
+        <Button Grid.Row="5" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center" Click="Cancel_Click" Content="{ns:Loc Cancel}"></Button>
+    </Grid>
+</Window>

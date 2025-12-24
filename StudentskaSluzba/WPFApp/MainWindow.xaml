@@ -1,0 +1,310 @@
+﻿<Window x:Class="WPFApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFApp"
+        xmlns:ns="clr-namespace:WPFApp.Localization"
+        mc:Ignorable="d"
+        Title="{ns:Loc StService}"
+        Loaded="Window_Loaded"
+        WindowStartupLocation="CenterScreen" Height="589" Width="933">
+    <Window.Resources>
+        <RoutedUICommand x:Key="Dodavanje" Text="Text" />
+        <RoutedUICommand x:Key="About" Text="Text" />
+        <RoutedUICommand x:Key="Edit" Text="Text" />
+        <RoutedUICommand x:Key="Delete" Text="Text"/>
+        <RoutedUICommand x:Key="Save" Text="Text" />
+
+     <Style TargetType="DataGridColumnHeader">
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <!-- Centriranje teksta -->
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <!-- Podebljan tekst -->
+            <Setter Property="FontSize" Value="14"/>
+            <!-- Veličina fonta -->
+            <Setter Property="Foreground" Value="Black"/>
+            <!-- Boja teksta -->
+            <Setter Property="Background" Value="LightGray"/>
+            <!-- Boja pozadine -->
+            <Setter Property="BorderBrush" Value="Gray"/>
+            <!-- Boja ivica -->
+            <Setter Property="BorderThickness" Value="1"/>
+            <!-- Debljina ivica -->
+            <!-- Stil za strelice sortiranja -->
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="DataGridColumnHeader">
+                    <Grid>
+                        <!-- Pozadina zaglavlja -->
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="{TemplateBinding BorderThickness}" />
+                        <!-- Tekst i strelice -->
+                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" 
+                                          VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
+                        <!-- Ikona strelica sortiranja -->
+                        <ContentControl x:Name="SortIcon" 
+                                        HorizontalAlignment="Right" 
+                                        VerticalAlignment="Center" 
+                                        Margin="5,0,5,0" 
+                                        Visibility="Visible">
+                            <Path Data="M 0 0 L 4 4 L 8 0 Z" 
+                                  Fill="Black" 
+                                  Width="8" 
+                                  Height="4"/>
+                        </ContentControl>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <!-- Prikaz strelica kada je kolona sortirana -->
+                        <Trigger Property="SortDirection" Value="Ascending">
+                            <Setter TargetName="SortIcon" Property="Visibility" Value="Visible"/>
+                            <Setter TargetName="SortIcon" Property="RenderTransform">
+                                <Setter.Value>
+                                    <RotateTransform Angle="0"/>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+                        <Trigger Property="SortDirection" Value="Descending">
+                            <Setter TargetName="SortIcon" Property="Visibility" Value="Visible"/>
+                            <Setter TargetName="SortIcon" Property="RenderTransform">
+                                <Setter.Value>
+                                    <RotateTransform Angle="180"/>
+                                </Setter.Value>
+                            </Setter>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+
+      </Style>
+    
+    </Window.Resources>
+    <Window.CommandBindings>
+        <CommandBinding Command="{StaticResource Dodavanje}" Executed="Dodaj" />
+        <CommandBinding Command="{StaticResource About}" Executed="About_page" />
+        <CommandBinding Command="{StaticResource Edit}" Executed="Edit" />
+        <CommandBinding Command="{StaticResource Delete}" Executed="Delete" />
+        <CommandBinding Command="{StaticResource Save}" Executed="Save_Click" />
+        
+        <CommandBinding Command="ApplicationCommands.Close" Executed="Close_Click" />
+    </Window.CommandBindings>
+    <Window.InputBindings>
+        <KeyBinding Key="N" Modifiers="Ctrl" Command="{StaticResource Dodavanje}" />
+        <KeyBinding Key="A" Modifiers="Ctrl" Command="{StaticResource About}" />
+        <KeyBinding Key="E" Modifiers="Ctrl" Command="{StaticResource Edit}" />
+        <KeyBinding Key="D" Modifiers="Ctrl" Command="{StaticResource Delete}" />
+        <KeyBinding Key="C" Modifiers="Ctrl" Command="ApplicationCommands.Close"></KeyBinding>
+    </Window.InputBindings>
+    <DockPanel>
+        <Border  DockPanel.Dock="Top" BorderThickness="2 2 2 0" BorderBrush="Black">
+            <Menu>
+                <MenuItem Header="{ns:Loc File}">
+
+                    <MenuItem Header="{ns:Loc New}" Click="Dodaj"  InputGestureText="Ctrl+N">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\add.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+
+                    <MenuItem Header="{ns:Loc Save}" Click="Save_Click" InputGestureText="Ctrl+S">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\diskette.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+
+                    <MenuItem Header="{ns:Loc Open}" Click="Add_Click" InputGestureText="Ctrl+O">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\open-folder.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                        <MenuItem Header="{ns:Loc Students}" Click="PrebaciNaStudente_Click"></MenuItem>
+                        <MenuItem Header="{ns:Loc Subjects}" Click="PrebaciNaPredmete_Click"></MenuItem>
+                        <MenuItem Header="{ns:Loc Professors}" Click="PrebaciNaProfesore_Click"></MenuItem>
+                        <MenuItem Header="{ns:Loc Departments}" Click="Katedre_Click"></MenuItem>
+                    </MenuItem>
+
+                    <MenuItem Header="{ns:Loc Close}" Click="Close_Click"  InputGestureText="Ctrl+C">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\close-button.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    
+                </MenuItem>
+                <MenuItem Header="{ns:Loc Edit}">
+                    <MenuItem Header="{ns:Loc Edit}" Click="Edit" InputGestureText="Ctrl+E">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\edit.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="{ns:Loc Delete}" Click="Delete" InputGestureText="Ctrl+D">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\delete.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="{ns:Loc Help}">
+                    <MenuItem Header="{ns:Loc About}" Click="About_page" InputGestureText="Ctrl+A">
+                        <MenuItem.Icon>
+                            <Image Source="ikonice\info-button.png" Width="16" Height="16" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="{ns:Loc Localization}">
+                    <MenuItem Header="{ns:Loc Serbian}" Click="MenuItem_Click_Serbian"></MenuItem>
+                    <MenuItem Header="{ns:Loc English}" Click="MenuItem_Click_English"></MenuItem>
+                </MenuItem>
+            </Menu>
+        </Border>
+        
+        <Border DockPanel.Dock="Top" BorderThickness="2" BorderBrush="Black">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*"></ColumnDefinition>
+                    <ColumnDefinition Width="5*"></ColumnDefinition>
+                    <ColumnDefinition Width="1*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Grid Grid.Column="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"></ColumnDefinition>
+                        <ColumnDefinition Width="1*"></ColumnDefinition>
+                        <ColumnDefinition Width="1*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Grid Grid.Column="0">
+                        <Button Width="30" Height="30"  ToolTip="{ns:Loc AddEntity}" Click="Dodaj">
+                            <Image Source="ikonice\add.png" Stretch="Uniform" ></Image>
+                        </Button>
+                    </Grid>
+                    <Grid Grid.Column="1">
+                        <Button Width="30" Height="30"   ToolTip="{ns:Loc EditEntity}" Click="Edit">
+                            <Image Source="ikonice\edit.png" Stretch="Uniform"></Image>
+                        </Button>
+                    </Grid>
+                    <Grid Grid.Column="2">
+                        <Button Width="30" Height="30"  ToolTip="{ns:Loc DeleteEntity}" Click="Delete">
+                            <Image Source="ikonice\delete.png" Stretch="Uniform"></Image>
+                        </Button>
+                    </Grid>
+                </Grid>
+                <Grid Grid.Column="1">
+
+                </Grid>
+                <Grid Grid.Column="2">
+                    <TextBox Width="200" HorizontalAlignment="Left" VerticalAlignment="Center" x:Name="SearchTextBox"   ToolTip="{ns:Loc Search}" KeyDown="SearchTextBox_KeyDown"></TextBox>
+                    <Button Width="30" Height="30" HorizontalAlignment="Right"  Click="Search_Click" ToolTip="{ns:Loc Search}">
+                        <Image Source="ikonice\search.png" Stretch="Uniform"></Image>
+                    </Button>
+                </Grid>
+            </Grid>
+        </Border>
+
+
+
+
+        <Border DockPanel.Dock="Bottom" BorderThickness="2" BorderBrush="Black">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                    <ColumnDefinition Width="2*"></ColumnDefinition>
+                    <ColumnDefinition Width="13*"></ColumnDefinition>
+                    <ColumnDefinition Width="3*"></ColumnDefinition>
+
+
+                </Grid.ColumnDefinitions>
+
+                <Label Grid.Column="0" Content="{ns:Loc StService}"></Label>
+                <Label Grid.Column="1" Content="{Binding ElementName=MyTabControl, Path=SelectedItem.Header}"></Label>
+                <Label Grid.Column="2"></Label>
+                <StatusBar Grid.Column="3">
+                    <TextBlock x:Name="MojeVremeIDatum" HorizontalAlignment="Right"  x:FieldModifier="public" ></TextBlock>
+                </StatusBar>
+
+            </Grid>
+        </Border>
+        
+        <Border DockPanel.Dock="Bottom" BorderThickness="2 0 2 0" BorderBrush="Black">
+            <TabControl Margin="20" x:Name="MyTabControl" FontSize="14">
+                <!-- Tab za studente -->
+                <TabItem Header="{ns:Loc Students}">
+                    <Grid>
+                        <DataGrid AutoGenerateColumns="False" HeadersVisibility="Column" Margin="20" 
+                  ItemsSource="{Binding DisplayedStudents}" CanUserAddRows="False" 
+                  x:Name="StudentiDataGrid" SelectionChanged="EditStudentDataGrid" Sorting="StudentiDataGrid_Sorting">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="{ns:Loc Index}" Binding="{Binding BrojIndeksa, Mode=OneWay}" Width="*" SortMemberPath="BrojIndeksa" />
+                                <DataGridTextColumn Header="{ns:Loc FirstName}" Binding="{Binding Ime, Mode=OneWay}" Width="*" SortMemberPath="Ime"/>
+                                <DataGridTextColumn Header="{ns:Loc LastName}" Binding="{Binding Prezime, Mode=OneWay}" Width="*" SortMemberPath="Prezime"/>
+                                <DataGridTextColumn Header="{ns:Loc YearOfStudy}" Binding="{Binding TrenutnaGodinaStudija, Mode=OneWay}" Width="*" SortMemberPath="TrenutnaGodinaStudija"/>
+                                <DataGridTextColumn Header="{ns:Loc FundingStatus}" Binding="{Binding Status, Mode=OneWay}" Width="*" SortMemberPath="Status"/>
+                                <DataGridTextColumn Header="{ns:Loc AverageGrade}" Binding="{Binding ProsecnaOcena, Mode=OneWay}" Width="*" SortMemberPath="ProsecnaOcena"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <!-- Navigacija kroz stranice -->
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,10,0,30">
+                            <Button Content="&lt;&lt;" Command="{Binding FirstPageCommand}" Margin="5"/>
+                            <Button Content="&lt;" Command="{Binding PreviousPageCommand}" Margin="5"/>
+                            <TextBlock Text="{Binding CurrentPage}" FontSize="16" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Text=" / " FontSize="16" VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding TotalPages}" FontSize="16" VerticalAlignment="Center" Margin="5"/>
+                            <Button Content=">" Command="{Binding NextPageCommand}" Margin="5"/>
+                            <Button Content=">>" Command="{Binding LastPageCommand}" Margin="5"/>
+                        </StackPanel>
+                    </Grid>
+                </TabItem>
+
+                <!-- Tab za profesore -->
+                <TabItem Header="{ns:Loc Professors}">
+                    <DataGrid AutoGenerateColumns="False" HeadersVisibility="Column" Margin="20" ItemsSource="{Binding Profesori}" CanUserAddRows="False" x:Name="ProfesoriDataGrid" SelectionChanged="EditProfesorDataGrid">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="{ns:Loc FirstName}" Binding="{Binding Ime, Mode=OneWay}" Width="*"/>
+                            <DataGridTextColumn Header="{ns:Loc LastName}" Binding="{Binding Prezime, Mode=OneWay}" Width="*"/>
+                            <DataGridTextColumn Header="{ns:Loc AcademicTitle}" Binding="{Binding Zvanje, Mode=OneWay}" Width="*"/>
+                            <DataGridTextColumn Header="{ns:Loc Email}" Binding="{Binding EmailAdresa, Mode=OneWay}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </TabItem>
+
+                <!-- Tab za predmete -->
+                <TabItem Header="{ns:Loc Subjects}">
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <DataGrid AutoGenerateColumns="False" HeadersVisibility="Column" Margin="20" 
+                  ItemsSource="{Binding Predmeti}" CanUserAddRows="False" 
+                  x:Name="PredmetiDataGrid" SelectionChanged="EditPredmetDataGrid">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="{ns:Loc CourseCode}" Binding="{Binding sifraPredmeta, Mode=OneWay}" Width="*"/>
+                                <DataGridTextColumn Header="{ns:Loc Name}" Binding="{Binding nazivPredmeta, Mode=OneWay}" Width="2*"/>
+                                <DataGridTextColumn Header="{ns:Loc ECTS}" Binding="{Binding ESPB, Mode=OneWay}" Width="*"/>
+                                <DataGridTextColumn Header="{ns:Loc YearOfStudy}" Binding="{Binding godinaStudija, Mode=OneWay}" Width="*"/>
+                                <DataGridTextColumn Header="{ns:Loc Semester}" Binding="{Binding semestar, Mode=OneWay}" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <!-- Dugmad na dnu, levo poravnata -->
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="25,10,0,10">
+                            <Button  Width="350" Height="100" Margin="0,0,10,0" Click="SviKojiSlusajuObaPredmeta_Click">
+                                <TextBlock Text="{ns:Loc SubjectsTabButton1}" TextWrapping="Wrap" TextAlignment="Center" Margin="5 5 5 5"/>
+                            </Button>
+                            <Button  Width="350" Height="100" Margin="0,0,10,0" Click="SviKojiSlusajuJedanAliNeIDrugiPredmet_Click">
+                                <TextBlock Text="{ns:Loc SubjectsTabButton2}" TextWrapping="Wrap" TextAlignment="Center" Margin="5 5 5 5"/>
+                            </Button>
+                        </StackPanel>
+                    </Grid>
+
+                </TabItem>
+            </TabControl>
+
+        </Border>
+        
+        
+    </DockPanel>
+
+
+</Window>
